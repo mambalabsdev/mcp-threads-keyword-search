@@ -1,6 +1,6 @@
 # Threads Keyword Search MCP Server
 
-[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-threads-keyword-search/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-threads-keyword-search)
+[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-threads-keyword-search/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-threads-keyword-search) <a href="https://serverdex.io/server/com-mambabuilt-mcp-threads-keyword-search?utm_source=badge"><img src="https://serverdex.io/brand/badge.svg" alt="Threads Keyword Search: listed on Serverdex" width="123" height="40" loading="lazy"></a>
 
 [![npm version](https://img.shields.io/npm/v/@mambalabsdev/mcp-threads-keyword-search)](https://www.npmjs.com/package/@mambalabsdev/mcp-threads-keyword-search) [![license](https://img.shields.io/github/license/mambalabsdev/mcp-threads-keyword-search)](https://github.com/mambalabsdev/mcp-threads-keyword-search/blob/main/LICENSE)
 
