@@ -1,0 +1,46 @@
+{
+  "name": "mamba-threads-keyword-search",
+  "displayName": "Threads Keyword Search",
+  "version": "1.0.2",
+  "description": "MCP server for Threads Keyword Search. Threads posts that contain your keywords, with author, date, likes, replies, and link, deduped across keywords. No login or key. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/threads-keyword-search",
+  "repository": "https://github.com/mambalabsdev/mcp-threads-keyword-search",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "threads",
+    "threads-scraper",
+    "social-listening",
+    "keyword-search"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/threads-keyword-search",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-threads-keyword-search/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-threads-keyword-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-threads-keyword-search@1.0.2"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
